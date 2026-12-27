@@ -315,6 +315,7 @@ use port `8000`, user `admin` and password `admin` in the installer (not tried i
 | [docs/WORKFLOW.md](docs/WORKFLOW.md) | Everyday build, install and debug commands |
 | [src/README.md](src/README.md) | Which program on the head unit comes from which source files |
 | [docs/CAR_INPUTS.md](docs/CAR_INPUTS.md) | Values the code still needs from the car, and how to collect them |
+| [docs/ENTRYNAV-PORT.md](docs/ENTRYNAV-PORT.md) | Plan for porting to the EntryNav1 (Tegra 3 / Linux) head unit — experimental, in progress |
 
 Everything builds with one command and the QNX SDP 6.5.0 toolchain: `python scripts/build_all.py` (add `--install` to
 put it on the car and reboot the head unit).
